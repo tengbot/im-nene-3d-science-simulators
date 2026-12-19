@@ -35,3 +35,22 @@ Official Platform: [https://nene.im/](https://nene.im/)
 | [Interactive 2x2 & 4x4 Punnett Square Genetics Lab](https://nene.im/punnett-square-calculator) | `punnett-square-calculator` | Cross monohybrid and dihybrid alleles in a live 2x2 or 4x4 Punnett square grid with instant genotype and phenotype percentages. |
 | [Interactive Covalent Molecule Builder & VSEPR Geometry Lab](https://nene.im/molecule-builder) | `molecule-builder` | Assemble covalent bonds, inspect valence shells, and explore 3D VSEPR molecular shapes directly inside Chrome or Safari. |
 | [Interactive Earth Axial Tilt (0-90 deg) & Seasons Simulator](https://nene.im/seasons-simulator) | `seasons-simulator` | Adjust Earth axial tilt from 0 to 90 degrees along its solar orbit to explore solstices, day length, and solar irradiance. |
+
+## Version 13 Subject Hubs & Interactive STEM Tools (Wave 2B)
+
+| Interactive Hub / Lab | Slug | Summary |
+| --- | --- | --- |
+| [I'm Nene Math Hub — 9 Visual Calculators & Proof Labs](https://nene.im/math) | `imnene-math-hub-v13` | Explore 9 free interactive math calculators and visual proof labs covering circles, derivatives, ratios, and bases. |
+| [I'm Nene Physics Hub — Gravity, Waves & Acoustics Labs](https://nene.im/physics) | `imnene-physics-hub-v13` | Free interactive physics and acoustics simulators covering gravity, earthquakes, tone generation, and sound sweeps. |
+| [I'm Nene Chemistry Hub — Visual Labs & Calculators](https://nene.im/chemistry) | `imnene-chem-hub-v13` | Free interactive chemistry laboratories for balancing equations, molarity dilutions, and building molecules online. |
+| [I'm Nene Biology Hub — Genetics, Perception & Human Body](https://nene.im/biology) | `imnene-bio-hub-v13` | Interactive biology, cognitive perception, and human body labs built for curious learners and classrooms. |
+| [Circle Calculator — Area, Circumference & 64-Wedge πr² Proof](https://nene.im/circle-calculator) | `imnene-circle-pi-proof` | Compute circle area, circumference, diameter, and radius with an interactive 64-wedge πr² rearrangement proof. |
+| [Proportion Calculator — Exact BigInt Ratio Solver](https://nene.im/proportion-calculator) | `imnene-proportion-v13` | Solve proportions with exact BigInt precision and an interactive visual ratio bar directly in the browser. |
+| [GCF Calculator — Factor Trees & LCM Visual Lab](https://nene.im/gcf-calculator) | `imnene-gcf-trees-v13` | Find greatest common factor and least common multiple with live prime factorization trees. |
+| [Derivative Calculator — Symbolic Steps & Tangent Graph](https://nene.im/derivative-calculator) | `imnene-derivative-tangent` | Differentiate expressions step by step with an interactive draggable tangent-line slope visualizer. |
+| [Right Triangle Calculator — Visual a²+b²=c² Proof](https://nene.im/right-triangle-calculator) | `imnene-pythagorean-v13` | Solve right triangle sides and angles alongside an interactive Pythagorean area proof visualizer. |
+| [Online Tone Generator — Web Audio Live Sound Wave Lab](https://nene.im/tone-generator) | `imnene-tone-webaudio` | Generate pure sine, square, triangle, and sawtooth tones online with a live oscilloscope waveform. |
+| [Sound Frequency Test — Sweep & Animal Hearing Ranges](https://nene.im/sound-frequency-test) | `imnene-freq-sweep-v13` | Sweep audible audio frequencies interactively and compare human vs animal hearing ranges visually. |
+| [Hearing Age Test — Educational High-Frequency Demo](https://nene.im/hearing-age-test) | `imnene-cochlea-demo-v13` | Non-medical educational 19 kHz to 8 kHz high-frequency cochlea sensitivity demo in the browser. |
+| [Stroop Effect Test — Cognitive Latency & Interference Lab](https://nene.im/stroop-effect-test) | `imnene-stroop-effect-lab` | Measure congruent vs incongruent color-word reaction time in milliseconds inside the browser. |
+| [Number Base Converter — Exact BigInt Base 2 to 36](https://nene.im/base-converter) | `imnene-base-converter-v13` | Convert arbitrary-size integers accurately across binary, octal, decimal, hex, and base 36. |
