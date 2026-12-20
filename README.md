@@ -54,3 +54,16 @@ Official Platform: [https://nene.im/](https://nene.im/)
 | [Hearing Age Test — Educational High-Frequency Demo](https://nene.im/hearing-age-test) | `imnene-cochlea-demo-v13` | Non-medical educational 19 kHz to 8 kHz high-frequency cochlea sensitivity demo in the browser. |
 | [Stroop Effect Test — Cognitive Latency & Interference Lab](https://nene.im/stroop-effect-test) | `imnene-stroop-effect-lab` | Measure congruent vs incongruent color-word reaction time in milliseconds inside the browser. |
 | [Number Base Converter — Exact BigInt Base 2 to 36](https://nene.im/base-converter) | `imnene-base-converter-v13` | Convert arbitrary-size integers accurately across binary, octal, decimal, hex, and base 36. |
+
+## Version 17 Flagship Interactive Science Simulators (9-Subject Labs)
+
+| Interactive Simulator | Subject | Slug | Summary |
+| --- | --- | --- | --- |
+| [Hurricane Simulator — Live Spiral Storm & Saffir-Simpson Lab](https://nene.im/hurricane-simulator) | Earth Science / Meteorology | `hurricane-simulator` | Adjust sea surface temperature, wind shear, and latitude to test Cat 1–5 winds, pressure, storm surge, and landfall. |
+| [Mandelbrot Set Zoom — Interactive Fractal & Complex Plane Explorer](https://nene.im/mandelbrot-set-zoom) | Mathematics / Complex Numbers | `mandelbrot-set-zoom` | Click or tap to zoom deep into the live Mandelbrot fractal, exploring Seahorse Valley, Elephant Valley, palettes, and z² + c. |
+| [Food Chain Simulator — Interactive Ecosystem & 10% Energy Pyramid Lab](https://nene.im/food-chain-simulator) | Biology / Ecology | `food-chain-simulator` | Experiment with a live meadow food chain (grass, rabbits, foxes, hawks), droughts, trophic cascades, and the 10% energy rule. |
+| [Plate Tectonics Simulator — Subduction, Ridges, Faults & 250 Ma Pangaea](https://nene.im/plate-tectonics-simulator) | Earth Science / Geology | `plate-tectonics-simulator` | Switch between subduction zones, divergent ridges, transform faults, and Himalayan uplift while scrubbing 250 Ma Pangaea drift. |
+| [Tree Age Calculator — ISA Growth Factor & Annual Ring Visualizer](https://nene.im/tree-age-calculator) | Botany / Environmental Science | `tree-age-calculator` | Estimate a living tree's age non-destructively using ISA growth factors with live annual growth ring visualization. |
+| [Blood Type Calculator — Educational ABO & Rh Punnett Square Lab](https://nene.im/blood-type-calculator) | Biology / Genetics | `blood-type-calculator` | Explore possible child blood types from parent ABO and Rh alleles using a live 2x2 Punnett square and compatibility matrix. |
+| [Pendulum Simulator — Interactive RK4 Gravity & Energy Conservation Lab](https://nene.im/pendulum-simulator) | Physics / Classical Mechanics | `pendulum-simulator` | Drag and swing a real-time RK4 physics pendulum with adjustable length, angle, damping, mass, planet gravity, and live KE/PE bars. |
+| [Solar Eclipse Simulator — Total Corona, Diamond Ring & Annular Lab](https://nene.im/solar-eclipse-simulator) | Astronomy / Earth-Sun-Moon Geometry | `solar-eclipse-simulator` | Simulate total, annular Ring of Fire, and partial solar eclipses live with Diamond Ring, Baily's Beads, corona, and shadow cones. |
