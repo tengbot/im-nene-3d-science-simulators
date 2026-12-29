@@ -67,3 +67,17 @@ Official Platform: [https://nene.im/](https://nene.im/)
 | [Blood Type Calculator — Educational ABO & Rh Punnett Square Lab](https://nene.im/blood-type-calculator) | Biology / Genetics | `blood-type-calculator` | Explore possible child blood types from parent ABO and Rh alleles using a live 2x2 Punnett square and compatibility matrix. |
 | [Pendulum Simulator — Interactive RK4 Gravity & Energy Conservation Lab](https://nene.im/pendulum-simulator) | Physics / Classical Mechanics | `pendulum-simulator` | Drag and swing a real-time RK4 physics pendulum with adjustable length, angle, damping, mass, planet gravity, and live KE/PE bars. |
 | [Solar Eclipse Simulator — Total Corona, Diamond Ring & Annular Lab](https://nene.im/solar-eclipse-simulator) | Astronomy / Earth-Sun-Moon Geometry | `solar-eclipse-simulator` | Simulate total, annular Ring of Fire, and partial solar eclipses live with Diamond Ring, Baily's Beads, corona, and shadow cones. |
+
+## Go Package: `sciencelab`
+
+Zero-dependency Go library implementing foundational physics and biology equations commonly used in [Interactive Science Simulators](https://nene.im/) and classroom virtual labs:
+
+- **Simple pendulum period** (`PendulumPeriod`)
+- **Escape velocity** (`EscapeVelocity`)
+- **Snell's law refraction & total internal reflection check** (`SnellRefraction`)
+- **Ideal gas pressure** (`IdealGasPressure`)
+- **Discrete logistic population growth** (`LogisticStep`)
+
+```bash
+go get github.com/tengbot/im-nene-3d-science-simulators@v0.1.0
+```
